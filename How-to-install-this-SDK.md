@@ -1,5 +1,22 @@
-## How to install SDK from source code
-1. Create pip package (tar archive) by using command `python setup.py sdist`
-2. Open directory _dist_ in the current folder
-3. Install pip package by using command `sudo pip install <name of tar archive>` (Linux)
-It will be installed in usr/local/python2.7/dist-packages/ (if you use pip)
+You have several ways to install this SDK
+
+## Install from pip repo
+``pip install dellemc-unity-sdk`` or ``pip3 install dellemc-unity-sdk`` <br>
+[link to pypi](https://pypi.org/project/dellemc-unity-sdk/)
+
+## Install from source
+
+### Variant 1
+
+    git clone https://github.com/ansible-dellemc-unity/dellemc-unity-sdk.git
+    cd dellemc-unity-sdk
+    python setup.py sdist
+    sudo pip install dist/dellemc_unity_sdk.xxxx.tar.gz
+
+### Variant 2
+
+    git clone https://github.com/ansible-dellemc-unity/dellemc-unity-sdk.git
+    cd dellemc-unity-sdk
+    python setup.py sdist bdist_wheel
+    sudo pip install dist/dellemc_unity_sdk-XXXX-pyY-none-any.whl  
+
