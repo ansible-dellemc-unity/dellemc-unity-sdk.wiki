@@ -3,7 +3,7 @@ This project helps you to write Ansible modules for DellEMC Unity easily, also i
 ## How to write modules
 
 According to our experience and [issue #4](https://github.com/ansible-dellemc-unity/dellemc-unity-sdk/issues/4) , 
-you should create an instance of AnsibleModule in your module. So to create you should argument_spec use:
+you should create an instance of AnsibleModule in your module. So to create you should use argument_spec:
 
 ``supportive_functions.create_arguments_for_ansible_module(array_of_dictionaries)`` or 
 ``supportive_functions.create_arguments_for_ansible_module(template)``
